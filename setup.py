@@ -45,7 +45,7 @@ extras_require = {
         "llama-index-postprocessor-flag-embedding-reranker==0.1.2",
         "docx2txt==0.8",
     ],
-    "android_assistant": ["pyshine==0.0.9", "opencv-python==4.6.0.66"],
+    "android_assistant": ["pyshine==0.0.9", "opencv-python==4.8.1.78"],
 }
 
 extras_require["test"] = [
